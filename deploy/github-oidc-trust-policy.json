@@ -12,7 +12,7 @@
           "token.actions.githubusercontent.com:aud": "sts.amazonaws.com"
         },
         "StringLike": {
-          "token.actions.githubusercontent.com:sub": "repo:JUDORAVI/sre-canary-controller:*"
+          "token.actions.githubusercontent.com:sub": "repo:JUDORAVI/canary-controller:*"
         }
       }
     }

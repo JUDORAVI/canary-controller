@@ -19,7 +19,7 @@ permissions:
   packages: write
 
 concurrency:
-  group: deploy-sre-canary-controller-${{ inputs.target || 'ecs' }}
+  group: deploy-canary-controller-${{ inputs.target || 'ecs' }}
   cancel-in-progress: false
 
 env:

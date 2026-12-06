@@ -12,7 +12,7 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/JUDORAVI/sre-canary-controller/internal/app"
+	"github.com/JUDORAVI/canary-controller/internal/app"
 )
 
 func main() {
